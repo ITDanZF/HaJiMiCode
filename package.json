@@ -8,7 +8,8 @@
   },
   "scripts": {
     "claude-haha": "bun run ./bin/claude-haha",
-    "start": "bun run ./bin/claude-haha"
+    "start": "bun run ./bin/claude-haha",
+    "dev": "bun run ./src/entrypoints/cli.tsx"
   },
   "dependencies": {
     "@anthropic-ai/sandbox-runtime": "^0.0.44",
